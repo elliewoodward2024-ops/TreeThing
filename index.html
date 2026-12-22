@@ -32,7 +32,8 @@
             <label class="input" for="messageInput">Your Message</label>
             <textarea style="transform: translateY(5px);resize: none; " maxlength="200" rows="1" required></textarea>
             
-            <p class="note">Everyone Who visits this page are able to read the messages you leave.</p>
+            <p class="note">WARNING!! <br>Everyone who visits this page are able to read the messages you leave.<br><br>
+            If you don't want anyone to know who left the message then enter "anonymous" as the name.</p>
             <button class="button" type="submit">Hang gift on tree!</button>
             <button type="button" id="formCancel" class="button">Cancel</button>
         </form>
@@ -42,7 +43,7 @@
         <img id="readGift" alt="" width="80">
         <p id="readMessage"></p>
         <p id="readName" class="note"></p>
-        <button id="closeButton" class="button">close</button>
+        <button id="closeButton" class="button">Close</button>
     </dialog>
 
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
